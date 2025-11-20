@@ -22,6 +22,7 @@ self.onmessage = function(e) {
     })
     .then(response => response.json())
     .then(data => {
+        console.log('Gemini API response data:', data);
         self.postMessage(data.candidates[0].content.parts[0].text);
     })
     .catch(error => {

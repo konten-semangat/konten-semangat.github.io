@@ -15,6 +15,8 @@ body {
     border: none;
     color: #6e6e73;
     font-weight: 600;
+cursor: pointer;
+user-select: none;
 }
 
 .nav-tabs .nav-link.active {
@@ -53,4 +55,8 @@ body {
     padding: 1.5rem;
     white-space: pre-wrap;
     font-family: "SF Mono", "Fira Code", "Fira Mono", "Roboto Mono", monospace;
+}
+
+.form-group * {
+margin-bottom: 10px;
 }

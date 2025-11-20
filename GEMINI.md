@@ -126,7 +126,6 @@ Contoh kalau nomor WA terdaftar:
   }
 }
 
-- Utamakan menggunakan web worker supaya proses script bisa jalan di background
 - Untuk AI, menggunakan Gemini dengan key AIzaSyB0ZdbSRI9TiHr6vJeYpdSvee6C11rTrTI dengan contoh curl:
 
 curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent" \

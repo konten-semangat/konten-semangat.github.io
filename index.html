@@ -96,6 +96,26 @@
                     <button class="btn btn-primary" @click="generate('mood')">Generate</button>
                 </div>
 
+                <div v-if="activeTab === 'Kirim WA'">
+                    <div class="form-group">
+                        <label>Nomor Telepon (contoh: +628123123123)</label>
+                        <input type="text" class="form-control" v-model="whatsapp.phone">
+                    </div>
+                    <div class="form-group">
+                        <label>ID Grup (contoh: 123123@g.us)</label>
+                        <input type="text" class="form-control" v-model="whatsapp.group_id">
+                    </div>
+                    <div class="form-group">
+                        <label>Pesan</label>
+                        <textarea class="form-control" v-model="whatsapp.message" rows="5"></textarea>
+                    </div>
+                    <button class="btn btn-success" @click="sendWhatsAppMessage">Kirim Pesan WA</button>
+                    <div class="mt-3" v-if="whatsapp.response">
+                        <p class="text-success" v-if="whatsapp.response.is_success">Pesan berhasil dikirim!</p>
+                        <p class="text-danger" v-else>Gagal mengirim pesan: {{ whatsapp.response.message }}</p>
+                    </div>
+                </div>
+
                 <div class="output mt-4" v-if="output">
                     <div v-html="marked(output)"></div>
                     <button class="btn btn-secondary btn-sm" @click="copy(output)">Copy</button>
