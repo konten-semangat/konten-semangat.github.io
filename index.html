@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Creation Booster</title>
+    <link rel="stylesheet" href="library/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="app" v-scope>
+        <header class="text-center py-5">
+            <h1>Content Creation Booster</h1>
+            <p class="lead">Boost ide & draft konten untuk jualan produk digital</p>
+        </header>
+
+        <div class="container">
+            <ul class="nav nav-tabs">
+                <li class="nav-item" v-for="tab in tabs">
+                    <a class="nav-link" :class="{ active: activeTab === tab }" @click="activeTab = tab">{{ tab }}</a>
+                </li>
+            </ul>
+
+            <div class="tab-content py-4">
+                <div v-if="activeTab === 'Ide Konten'">
+                    <div class="form-group">
+                        <label>Tema produk digital</label>
+                        <input type="text" class="form-control" v-model="ideKonten.tema">
+                    </div>
+                    <div class="form-group">
+                        <label>Target audiens</label>
+                        <input type="text" class="form-control" v-model="ideKonten.audiens">
+                    </div>
+                    <div class="form-group">
+                        <label>Gaya konten</label>
+                        <select class="form-control" v-model="ideKonten.gaya">
+                            <option>Edukasi</option>
+                            <option>Storytelling</option>
+                            <option>Hard truth</option>
+                            <option>Humor</option>
+                            <option>Selling halus</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Jumlah ide</label>
+                        <input type="number" class="form-control" v-model="ideKonten.jumlah">
+                    </div>
+                    <button class="btn btn-primary" @click="generate('ideKonten')">Generate</button>
+                </div>
+
+                <div v-if="activeTab === 'Hook'">
+                    <div class="form-group">
+                        <label>Niche produk digital</label>
+                        <input type="text" class="form-control" v-model="hook.niche">
+                    </div>
+                    <div class="form-group">
+                        <label>Masalah yang audiens alami</label>
+                        <input type="text" class="form-control" v-model="hook.masalah">
+                    </div>
+                    <button class="btn btn-primary" @click="generate('hook')">Generate</button>
+                </div>
+
+                <div v-if="activeTab === 'Threads/Caption'">
+                    <div class="form-group">
+                        <label>Produk digital yang dijual</label>
+                        <input type="text" class="form-control" v-model="threads.produk">
+                    </div>
+                    <div class="form-group">
+                        <label>Angle konten</label>
+                        <input type="text" class="form-control" v-model="threads.angle">
+                    </div>
+                    <div class="form-group">
+                        <label>Panjang konten</label>
+                        <select class="form-control" v-model="threads.panjang">
+                            <option>Pendek</option>
+                            <option>Sedang</option>
+                            <option>Panjang</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" @click="generate('threads')">Generate</button>
+                </div>
+
+                <div v-if="activeTab === 'CTA Jualan'">
+                    <div class="form-group">
+                        <label>Produk</label>
+                        <input type="text" class="form-control" v-model="cta.produk">
+                    </div>
+                    <button class="btn btn-primary" @click="generate('cta')">Generate</button>
+                </div>
+
+                <div v-if="activeTab === 'Mood Booster'">
+                     <div class="form-group">
+                        <label>Produk</label>
+                        <input type="text" class="form-control" v-model="mood.produk">
+                    </div>
+                    <button class="btn btn-primary" @click="generate('mood')">Generate</button>
+                </div>
+
+                <div class="output mt-4" v-if="output">
+                    <div v-html="marked(output)"></div>
+                    <button class="btn btn-secondary btn-sm" @click="copy(output)">Copy</button>
+                    <button class="btn btn-secondary btn-sm" @click="download(output)">Download txt</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="library/petite-vue.iife.js"></script>
+    <script src="library/localforage.min.js"></script>
+    <script src="library/marked.umd.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

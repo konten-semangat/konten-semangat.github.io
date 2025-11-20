@@ -1,0 +1,204 @@
+# 🌐 **BRIEF WEBSITE: “Content Creation Booster” (HTML + Gemini API)**
+
+Website HTML yang berfungsi sebagai **mesin penghasil ide konten**, **struktur konten**, dan **draft konten jadi** untuk jualan produk digital di Lynk.
+
+---
+
+# 🎯 **1. Tujuan Utama**
+
+Membuat tools berbasis web yang:
+
+* Menyediakan *content prompts* otomatis
+* Menghasilkan draft konten (Threads, IG, TikTok script, caption)
+* Memberi ide jualan, angle marketing, hook, CTA
+* Bantu kamu *memulai* konten tanpa mikir lama
+* Memancing mood & semangat bikin konten harian
+
+Website ini akan jadi **“mesin bensin kreatif”** sebelum kamu membuat konten sesungguhnya.
+
+---
+
+# 👥 **2. Target Pengguna**
+
+* Kreator produk digital yang jualan di Lynk
+* Creator IG/Threads/TikTok
+* Penulis konten
+* Solopreneur
+
+---
+
+# ⭐ **3. Fitur Utama Tools**
+
+## ✅ **1. Generator Ide Konten**
+
+User input:
+
+* Tema produk digital
+* Target audiens
+* Gaya konten (edukasi / storytelling / hard truth / humor / selling halus)
+* Jumlah ide yang ingin dibuat
+
+Output:
+
+* 10–30 ide konten relevan
+* Judul + angle + alasan kenapa angle ini menarik
+
+---
+
+## ✅ **2. Generator Hook (Pemberhenti Scroll)**
+
+Input:
+
+* Niche produk digital
+* Masalah yang audiens alami
+
+Output:
+
+* 20 hook siap pakai
+* Format hook:
+
+  * Kontra
+  * Curhat
+  * Data mengejutkan
+  * Cerita pribadi
+  * Pertanyaan pedas
+
+---
+
+## ✅ **3. Generator Threads / Caption / Script**
+
+Input:
+
+* Produk digital yang dijual
+* Angle konten (misal: manfaat, kesalahan umum, cerita)
+* Panjang konten
+
+Output:
+
+* Draft utas Threads siap posting
+* Caption IG siap pakai
+* Script video pendek 30–60 detik
+
+---
+
+## ✅ **4. Selling Helper (CTA Halus)**
+
+Generator CTA yang:
+
+* Tidak maksa
+* Natural
+* Cocok untuk media sosial modern
+
+---
+
+## ✅ **5. Mood Booster Prompt**
+
+Tombol “Give me motivation” menghasilkan:
+
+* Dorongan semangat
+* Pengingat tujuan
+* Kalimat self-boosting
+* Mini-quote marketing
+
+Ini untuk menaikkan mood sebelum bikin konten.
+
+---
+
+# 📄 **5. Struktur Halaman Website**
+
+## **1. Header**
+
+* Nama tools: “Content Creation Booster”
+* Deskripsi singkat: *Boost ide & draft konten untuk jualan produk digital*
+
+## **2. Panel Menu / Tabs**
+
+* Ide Konten
+* Hook
+* Threads/Caption
+* CTA Jualan
+* Mood Booster
+
+## **3. Panel Input**
+
+Setiap tab punya input sederhana, misalnya:
+
+**Contoh (Tab: Ide Konten):**
+
+* Nama produk
+* Target audiens
+* Gaya konten
+* Jumlah ide
+
+**Contoh (Tab: Threads):**
+
+* Tema
+* Angle
+* Platform
+
+## **4. Hasil Output**
+
+* Area teks
+* Tombol “Copy”
+* Tombol “Download txt” (opsional)
+
+---
+
+# 🔥 **6. Prompt Internal (Untuk Developer)**
+
+### 1️⃣ Generator Ide Konten
+
+```
+Buatkan ide konten untuk menjual produk digital bernama "{{product}}".
+Target audiens: {{audience}}.
+Gaya konten: {{style}}.
+Jumlah ide: {{count}}.
+
+Format:
+1. Judul ide
+   - Penjelasan angle
+   - Kenapa konten ini menarik
+```
+
+### 2️⃣ Hook Generator
+
+```
+Buatkan 20 hook untuk konten tentang "{{topic}}" dengan gaya {{style}}.
+Jenis hook campur: kontra, storytelling, pertanyaan, fakta pedas.
+```
+
+### 3️⃣ Threads / Caption
+
+```
+Buatkan utas Threads yang rapi dan engaging tentang "{{topic}}".
+Angle: {{angle}}.
+Target: menjual produk digital {{product}} secara halus.
+Akhiri dengan CTA soft selling.
+```
+
+### 4️⃣ CTA Halus
+
+```
+Buatkan 10 CTA halus untuk mengarahkan audiens membeli produk "{{product}}".
+Gaya modern, non-pushy.
+```
+
+### 5️⃣ Mood Booster
+
+```
+Beri aku motivasi singkat penuh energi untuk membuat konten tentang "{{product}}".
+```
+
+---
+
+# 🧪 **7. Contoh UX Flow Pengguna**
+
+1. Buka website → pilih tab “Ide Konten”
+2. Isi “Produk: Canva Template Planner”
+3. Style: Storytelling
+4. Klik Generate → tools memberi 20 ide konten
+5. Pilih satu → pindah ke tab “Buat Threads”
+6. Klik Generate → draft utas selesai
+7. Copy → posting → selesai!
+
+Kamu pun akan **semakin semangat** karena proses jadi *ringan banget*.
